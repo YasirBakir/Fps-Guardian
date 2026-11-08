@@ -62,7 +62,7 @@
 ## 👨‍💻 Geliştirici
 
 **Yasir Bakır**  
-* 🌐 **Bio Link:** [.is-a.dev/Yasir](https://yasirbakir.is-a.dev/)
+* 🌐 **Bio Link:** [.is-a.dev/yasirbakir](https://yasirbakir.is-a.dev/)
 * 🐙 **GitHub:** [@HaciYasir](https://github.com/HaciYasir)
 
 ---
